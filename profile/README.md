@@ -4,7 +4,7 @@
 ![Reach the stars](https://res.cloudinary.com/dgb1oqgt3/image/upload/v1666847673/gif_bdzix4.gif)
 
 ## 🌟 About Us  
-We are **[Ignitia]**, a passionate group of engineers, scientists, and space enthusiasts dedicated to designing, building, and launching rockets. Our mission is to **[state your mission, e.g., advance rocketry, compete in global competitions, inspire STEM education, etc.]**.  
+We are Ignitia Rocket Lab, the experimental rocketry team of Tecnológico de Monterrey, Campus Guadalajara, dedicated to advancing the development of aerospace technology through a multidisciplinary approach. Our mission is to provide students with the opportunity to apply and expand their knowledge in engineering, science, and technology, fostering hands-on learning and teamwork.
 
 ### 🚀 What We Do:
 - **Rocket Design & Development**: From concept to launch, we build high-performance rockets.
