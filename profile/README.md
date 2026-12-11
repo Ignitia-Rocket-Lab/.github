@@ -66,12 +66,12 @@ We have **36 active members** today.
       <sub><b>ENMICE 2025</b></sub>
     </td>
     <td align="center" width="33%" valign="top">
-      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/lasc-2026-results.jpg" alt="Team at the LASC 2026 table with the rocket" width="100%"><br>
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/lasc-2026-team.jpg" alt="Team at LASC 2026 with the Mexican flag" width="100%"><br>
       <sub><b>LASC 2026</b> · 9th of 45, Rocket Challenge (1 km)</sub>
     </td>
     <td align="center" width="33%" valign="top">
-      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/lasc-2026-team.jpg" alt="Team at LASC 2026 with the Mexican flag" width="100%"><br>
-      <sub><b>LASC 2026</b> · the team</sub>
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/directive-board.jpg" alt="Current directive board of Ignitia Rocket Lab" width="100%"><br>
+      <sub><b>Current directive board</b><br>36 active members</sub>
     </td>
   </tr>
 </table>
@@ -181,18 +181,10 @@ WIRIKUTA has a 95% ignition success rate and has retrieved data in 100% of tests
 
 ## The team
 
-<table>
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/directive-board.jpg" alt="Current directive board of Ignitia Rocket Lab" width="100%"><br>
-      <sub><b>Current directive board</b><br>36 active members</sub>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/team-electronics.jpg" alt="Ignitia Rocket Lab electronics team outdoors" width="100%"><br>
-      <sub><b>Electronics team</b></sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/team-electronics.jpg" alt="Ignitia Rocket Lab electronics team outdoors" width="420"><br>
+  <sub>Electronics team</sub>
+</p>
 
 ---
 
