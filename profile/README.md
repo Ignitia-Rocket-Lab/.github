@@ -144,7 +144,7 @@ The IGNIS-1 rocket that flew in the Rocket Challenge at LASC 2026, with its avio
 
 <table>
   <tr>
-    <td width="46%" valign="middle">
+    <td width="46%" valign="middle" align="center">
       <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/wirikuta-test-bench.jpg" alt="WIRIKUTA test bench: aluminium frame with the control box and red safety cable" height="220">
     </td>
     <td valign="middle">
