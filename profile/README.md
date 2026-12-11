@@ -182,14 +182,6 @@ WIRIKUTA has a 95% ignition success rate and has retrieved data in 100% of tests
 | [Banco-de-pruebas](https://github.com/Ignitia-Rocket-Lab/Banco-de-pruebas) | Earlier test bench code |
 | [Ignitia-Rocket-Lab.github.io](https://github.com/Ignitia-Rocket-Lab/Ignitia-Rocket-Lab.github.io) | Team webpage |
 
----|---|
-| [FlightComputer](https://github.com/Ignitia-Rocket-Lab/FlightComputer) | Flight computer for experimental rockets, based on an STM32 with barometer, IMU, GPS and LoRa |
-| [ESP32_flightComputer](https://github.com/Ignitia-Rocket-Lab/ESP32_flightComputer) | ESP32 flight computer: development and tests |
-| [werika-I-fc-dev](https://github.com/Ignitia-Rocket-Lab/werika-I-fc-dev) | Firmware for the Werika I flight computer |
-| [tatei_werika-I-fc-dev](https://github.com/Ignitia-Rocket-Lab/tatei_werika-I-fc-dev) | Firmware for the Tatei Werika I flight computer |
-| [payload-ignitia-2024](https://github.com/Ignitia-Rocket-Lab/payload-ignitia-2024) | Radiation payload: Geiger counter logged to SD, Arduino Nano |
-| [Banco-de-pruebas](https://github.com/Ignitia-Rocket-Lab/Banco-de-pruebas) | Test bench |
-| [Ignitia-Rocket-Lab.github.io](https://github.com/Ignitia-Rocket-Lab/Ignitia-Rocket-Lab.github.io) | Team webpage |
 
 ---
 
