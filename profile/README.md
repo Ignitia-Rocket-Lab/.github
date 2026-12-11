@@ -48,29 +48,29 @@ We have **36 active members** today.
 <table>
   <tr>
     <td align="center" width="33%" valign="top">
-      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/history-2022.jpg" alt="Team with Akira II and Watakame I, 2022" width="100%"><br>
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/history-2022.jpg" alt="Team with Akira II and Watakame I, 2022" height="200"><br>
       <sub><b>2022</b> · Akira II and Watakame I</sub>
     </td>
     <td align="center" width="33%" valign="top">
-      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/history-2023.jpg" alt="Team at the Spaceport America Cup, 2023" width="100%"><br>
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/history-2023.jpg" alt="Team at the Spaceport America Cup, 2023" height="200"><br>
       <sub><b>2023</b> · Spaceport America Cup</sub>
     </td>
     <td align="center" width="33%" valign="top">
-      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/history-2024.jpg" alt="Team with Watakame IA, 2024" width="100%"><br>
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/history-2024.jpg" alt="Team with Watakame IA, 2024" height="200"><br>
       <sub><b>2024</b> · Watakame IA</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="33%" valign="top">
-      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/history-enmice-2025.jpg" alt="Team at ENMICE 2025" width="100%"><br>
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/history-enmice-2025.jpg" alt="Team at ENMICE 2025" height="200"><br>
       <sub><b>ENMICE 2025</b></sub>
     </td>
     <td align="center" width="33%" valign="top">
-      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/lasc-2026-team.jpg" alt="Team at LASC 2026 with the Mexican flag" width="100%"><br>
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/lasc-2026-team.jpg" alt="Team at LASC 2026 with the Mexican flag" height="200"><br>
       <sub><b>LASC 2026</b> · 9th of 45, Rocket Challenge (1 km)</sub>
     </td>
     <td align="center" width="33%" valign="top">
-      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/directive-board.jpg" alt="Current directive board of Ignitia Rocket Lab" width="100%"><br>
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/directive-board.jpg" alt="Current directive board of Ignitia Rocket Lab" height="200"><br>
       <sub><b>Current directive board</b><br>36 active members</sub>
     </td>
   </tr>
