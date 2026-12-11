@@ -104,7 +104,7 @@ The Latin American Space Challenge, September 2026. Rocket Challenge (1 km): **9
 <table>
   <tr>
     <td width="46%" valign="middle">
-      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/ignis-v2.png" alt="IGNIS v2 flight computer with LEDs on" width="100%">
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/ignis-v2.png" alt="IGNIS v2 flight computer with LEDs on" height="220">
     </td>
     <td valign="middle">
 
@@ -122,17 +122,30 @@ Repository: [IGNIS v2](https://github.com/IgnitiaRocketLab/IGNIS-v2-FlightComput
   </tr>
 </table>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/ignis-hardware.jpg" alt="IGNIS-1 rocket and flight-computer hardware on the table" width="360"><br>
-  <sub>IGNIS-1 rocket and flight-computer hardware</sub>
-</p>
+<table>
+  <tr>
+    <td width="46%" valign="middle" align="center">
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/ignis-hardware.jpg" alt="IGNIS-1 rocket and flight-computer hardware on the table" height="220"><br>
+      <sub>IGNIS-1 rocket and flight-computer hardware</sub>
+    </td>
+    <td valign="middle">
+
+The IGNIS-1 rocket that flew in the Rocket Challenge at LASC 2026, with its avionics bays and the IGNIS flight computer board on its test mount.
+
+- IGNIS-1, flown in the Rocket Challenge at LASC 2026
+- Avionics bays that house the recovery electronics
+- IGNIS flight computer on its test mount
+
+</td>
+  </tr>
+</table>
 
 ### WIRIKUTA Test Bench
 
 <table>
   <tr>
     <td width="46%" valign="middle">
-      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/wirikuta-test-bench.jpg" alt="WIRIKUTA test bench: aluminium frame with the control box and red safety cable" width="100%">
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/wirikuta-test-bench.jpg" alt="WIRIKUTA test bench: aluminium frame with the control box and red safety cable" height="220">
     </td>
     <td valign="middle">
 
