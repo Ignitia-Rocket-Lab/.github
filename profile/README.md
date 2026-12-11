@@ -181,10 +181,28 @@ WIRIKUTA has a 95% ignition success rate and has retrieved data in 100% of tests
 
 ## The team
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/team-electronics.jpg" alt="Ignitia Rocket Lab electronics team outdoors" width="420"><br>
-  <sub>Electronics team</sub>
-</p>
+<table>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/team-group-2026.jpg" alt="The whole Ignitia Rocket Lab team on a dry field" width="100%"><br>
+      <sub><b>The whole team</b></sub>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/team-enmice-2025.jpg" alt="Ignitia Rocket Lab team at ENMICE 2025" width="100%"><br>
+      <sub><b>ENMICE 2025</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/team-lasc-2026.jpg" alt="Four team members with the IGNIS-1 rocket at LASC 2026" width="100%"><br>
+      <sub><b>LASC 2026</b> · with IGNIS-1</sub>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/team-electronics.jpg" alt="Ignitia Rocket Lab electronics team outdoors" width="100%"><br>
+      <sub><b>Electronics team</b></sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
