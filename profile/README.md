@@ -22,7 +22,7 @@ We have **36 active members** today.
 **Pasión con Impacto.**
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/team-group-2026.jpg" alt="The whole Ignitia Rocket Lab team on a dry field" width="720"><br>
+  <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/team-group-2026.jpg" alt="The whole Ignitia Rocket Lab team on a dry field" width="480"><br>
   <sub>The whole team</sub>
 </p>
 
