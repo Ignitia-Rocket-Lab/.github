@@ -5,10 +5,10 @@
 </p>
 
 <p align="center">
-  <a href="https://ignitia.space"><img alt="Website" src="https://img.shields.io/badge/Website-ignitia.space-000000?style=for-the-badge&logo=firefoxbrowser&logoColor=white&labelColor=3a559a"></a>
-  <a href="https://www.linkedin.com/company/ignitia-rocket-lab"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=3a559a"></a>
-  <a href="https://www.instagram.com/ignitia.rocketlab"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white&labelColor=3a559a"></a>
-  <a href="mailto:ignitia.rocketlab@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white&labelColor=3a559a"></a>
+  <a href="https://ignitia.space"><img alt="Website" src="https://img.shields.io/badge/Website-ignitia.space-000000?style=for-the-badge&logo=firefoxbrowser&logoColor=white&labelColor=326171"></a>
+  <a href="https://www.linkedin.com/company/ignitia-rocket-lab"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=326171"></a>
+  <a href="https://www.instagram.com/ignitia.rocketlab"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white&labelColor=326171"></a>
+  <a href="mailto:ignitia.rocketlab@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white&labelColor=326171"></a>
 </p>
 
 ---
