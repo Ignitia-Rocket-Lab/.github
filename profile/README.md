@@ -3,7 +3,7 @@
 
 ![Reach the stars](https://res.cloudinary.com/dgb1oqgt3/image/upload/v1666847673/gif_bdzix4.gif)
 
-🌐 [ignitia.space](https://ignitia.space) · 📸 [Instagram](https://www.instagram.com/ignitia.rocketlab) · 💌 [ignitia.rocketlab@gmail.com](mailto:ignitia.rocketlab@gmail.com)
+🌐 [ignitia.space](https://ignitia.space) · 💼 [LinkedIn](https://www.linkedin.com/company/ignitia-rocket-lab) · 📸 [Instagram](https://www.instagram.com/ignitia.rocketlab) · 💌 [ignitia.rocketlab@gmail.com](mailto:ignitia.rocketlab@gmail.com)
 
 ## 🌟 About Us
 
