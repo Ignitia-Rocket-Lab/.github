@@ -61,6 +61,12 @@ The Latin American Space Challenge. Our rockets and CanSat competed in September
       <sub><b>CanSat, Satellite Challenge</b>: <b>9th of 50</b><br>Team at LASC 2026</sub>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/launch-lasc-rail.jpg" alt="Rocket on the launch rail at LASC 2026" width="260"><br>
+      <sub>On the launch rail at LASC 2026</sub>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -112,6 +118,11 @@ WIRIKUTA has a 95% ignition success rate and has retrieved data in 100% of tests
 ## The team
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/team-group-2026.jpg" alt="The whole Ignitia Rocket Lab team on a dry field" width="720"><br>
+  <sub>The whole team</sub>
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/team-fil-2026.jpg" alt="Ignitia Rocket Lab team at the Tecnológico de Monterrey stand at FIL Guadalajara 2026" width="420"><br>
   <sub>FIL Guadalajara 2026, Tecnológico de Monterrey stand</sub>
 </p>
@@ -125,6 +136,27 @@ WIRIKUTA has a 95% ignition success rate and has retrieved data in 100% of tests
     <td align="center" width="50%">
       <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/team-electronics.jpg" alt="Ignitia Rocket Lab team members outdoors" width="100%"><br>
       <sub>Electronics team</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Launch days
+
+<table>
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/launch-tower.jpg" alt="Team setting up the launch tower" width="100%"><br>
+      <sub>Setting up the launch tower</sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/launch-prep.jpg" alt="Team preparing under the launch tent" width="100%"><br>
+      <sub>Pre-launch checks under the team tent</sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/launch-wati-ii.jpg" alt="WATI II on the launch rail with the team" width="100%"><br>
+      <sub>WATI II on the launch rail</sub>
     </td>
   </tr>
 </table>
