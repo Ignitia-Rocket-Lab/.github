@@ -17,11 +17,89 @@
 
 Ignitia Rocket Lab is the experimental rocketry team of Tecnológico de Monterrey, Campus Guadalajara. We design, build, test and fly our own rockets and the electronics that fly with them. Every launch teaches the next one, and the team gives students hands-on experience in engineering, science and teamwork.
 
+We have **36 active members** today.
+
 **Pasión con Impacto.**
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/team-group-2026.jpg" alt="The whole Ignitia Rocket Lab team on a dry field" width="720"><br>
+  <sub>The whole team</sub>
+</p>
 
 ---
 
-## IGNIS flight computer
+## Milestones
+
+| When | Milestone |
+|---|---|
+| 2022 | **AKIRA II** validation mission: 1,000 m apogee, validating flight stability, recovery and onboard electronics |
+| 2023 | **WATAKAME I** at the Spaceport America Cup: first Mexican team to complete the full mission profile (rank 79) |
+| 2023–2024 | **ENMICE**: WATAKAME IA, designed for 5,000 m apogee; Technical Excellence Award |
+| Oct 2025 | **WATI I** qualification mission: first successful launch, 124 m apogee |
+| 2025 | **ENMICE 2025**: WATI I launch (129 m), 2nd place in project presentation, Honorary Recognition for Team Conduct |
+| 2025 | **Engineering Expo TEC**: 1st place, Physical Prototype |
+| 2026 | **LASC 2026**, Brazil: IGNIS v2.2 flew as the primary flight computer; 9th of 45 in the Rocket Challenge (1 km) and 9th of 50 in the Satellite Challenge |
+| 2026 | **FIL Guadalajara**: presented the whole journey to LASC, from the rockets we built to the electronics and avionics behind them |
+
+---
+
+## Highlights
+
+<table>
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/history-2022.jpg" alt="Team with Akira II and Watakame I, 2022" width="100%"><br>
+      <sub><b>2022</b> · Akira II and Watakame I</sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/history-2023.jpg" alt="Team at the Spaceport America Cup, 2023" width="100%"><br>
+      <sub><b>2023</b> · Spaceport America Cup</sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/history-2024.jpg" alt="Team with Watakame IA, 2024" width="100%"><br>
+      <sub><b>2024</b> · Watakame IA</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/history-enmice-2025.jpg" alt="Team at ENMICE 2025" width="100%"><br>
+      <sub><b>ENMICE 2025</b></sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/lasc-2026-results.jpg" alt="Team at the LASC 2026 table with the rocket" width="100%"><br>
+      <sub><b>LASC 2026</b> · 9th of 45, Rocket Challenge (1 km)</sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/lasc-2026-team.jpg" alt="Team at LASC 2026 with the Mexican flag" width="100%"><br>
+      <sub><b>LASC 2026</b> · the team</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## LASC 2026, Brazil
+
+The Latin American Space Challenge, September 2026. Rocket Challenge (1 km): **9th of 45**. Satellite Challenge (CanSat): **9th of 50**.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/lasc-2026-rocket-patch.png" alt="IGNIS-1 2026-072 mission patch, Rocket Challenge" width="70%"><br>
+      <sub><b>IGNIS-1 · 2026-072</b><br>Rocket Challenge mission patch</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/launch-lasc-rail.jpg" alt="Rocket on the launch rail at LASC 2026" width="60%"><br>
+      <sub>On the launch rail at LASC 2026</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Our projects
+
+### IGNIS Flight Computer
 
 <table>
   <tr>
@@ -44,49 +122,10 @@ Repository: [IGNIS v2](https://github.com/IgnitiaRocketLab/IGNIS-v2-FlightComput
   </tr>
 </table>
 
----
-
-## LASC 2026, Brazil
-
-The Latin American Space Challenge. Our rockets and CanSat competed in September 2026.
-
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/lasc-2026-rocket-patch.png" alt="IGNIS-1 2026-072 mission patch, Rocket Challenge" width="70%"><br>
-      <sub><b>IGNIS-1 · 2026-072</b><br>Rocket Challenge (1 km): <b>9th of 45</b></sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/team-lasc-2026.jpg" alt="Ignitia Rocket Lab team with a rocket at LASC 2026" width="100%"><br>
-      <sub><b>CanSat, Satellite Challenge</b>: <b>9th of 50</b><br>Team at LASC 2026</sub>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/launch-lasc-rail.jpg" alt="Rocket on the launch rail at LASC 2026" width="260"><br>
-      <sub>On the launch rail at LASC 2026</sub>
-    </td>
-  </tr>
-</table>
-
----
-
-## Milestones
-
-| When | Milestone |
-|---|---|
-| 2022 | **AKIRA II** validation mission: 1,000 m apogee, validating flight stability, recovery and onboard electronics |
-| 2023 | **WATAKAME I** at the Spaceport America Cup: first Mexican team to complete the full mission profile (rank 79) |
-| 2023–2024 | **ENMICE**: WATAKAME IA, designed for 5,000 m apogee; Technical Excellence Award |
-| Oct 2025 | **WATI I** qualification mission: first successful launch, 124 m apogee |
-| 2025 | **ENMICE 2025**: WATI I launch (129 m), 2nd place in project presentation, Honorary Recognition for Team Conduct |
-| 2025 | **Engineering Expo TEC**: 1st place, Physical Prototype |
-| 2026 | **LASC 2026**, Brazil: IGNIS v2.2 flew as the primary flight computer; 9th of 45 in the Rocket Challenge (1 km) and 9th of 50 in the Satellite Challenge |
-| 2026 | **FIL Guadalajara**: presented the whole journey to LASC, from the rockets we built to the electronics and avionics behind them |
-
----
-
-## Our projects
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/ignis-hardware.jpg" alt="IGNIS-1 rocket and flight-computer hardware on the table" width="360"><br>
+  <sub>IGNIS-1 rocket and flight-computer hardware</sub>
+</p>
 
 ### WIRIKUTA Test Bench
 
@@ -118,8 +157,8 @@ WIRIKUTA has a 95% ignition success rate and has retrieved data in 100% of tests
 ## The team
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/team-group-2026.jpg" alt="The whole Ignitia Rocket Lab team on a dry field" width="720"><br>
-  <sub>The whole team</sub>
+  <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/directive-board.jpg" alt="Current directive board of Ignitia Rocket Lab" width="360"><br>
+  <sub>Current directive board, 36 active members</sub>
 </p>
 
 <p align="center">
@@ -127,18 +166,10 @@ WIRIKUTA has a 95% ignition success rate and has retrieved data in 100% of tests
   <sub>FIL Guadalajara 2026, Tecnológico de Monterrey stand</sub>
 </p>
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/team-enmice-2025.jpg" alt="Ignitia Rocket Lab team at ENMICE 2025" width="100%"><br>
-      <sub>ENMICE 2025</sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/team-electronics.jpg" alt="Ignitia Rocket Lab team members outdoors" width="100%"><br>
-      <sub>Electronics team</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/team-electronics.jpg" alt="Ignitia Rocket Lab electronics team outdoors" width="420"><br>
+  <sub>Electronics team</sub>
+</p>
 
 ---
 
