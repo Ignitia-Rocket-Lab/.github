@@ -169,6 +169,20 @@ WIRIKUTA has a 95% ignition success rate and has retrieved data in 100% of tests
 
 | Repository | What it is |
 |---|---|
+| [IGNIS v2 flight computer](https://github.com/IgnitiaRocketLab/IGNIS-v2-FlightComputer) | ESP32-S3 flight computer flown at LASC 2026: LoRa telemetry, 2-channel pyro deployment, GPS and microSD logging |
+| [IGNIS v5 flight computer](https://github.com/Emilio-Guadarrama/IGNIS-v5-FlightComputer) | IGNIS redesign for turnkey assembly: ESP32-S3, LoRa, GNSS, IMU, barometer, dual pyro and adaptive apogee detection |
+| [VEGA V1.3 flight computer](https://github.com/LuisFLara04/VEGA-V1.3-FlightComputer) | Simplified flight computer designed by the new electronics members, hardware in Altium |
+| [MAGNIS v1 ground station](https://github.com/Emilio-Guadarrama/MAGNIS-v1-GroundStation) | Ground station for IGNIS: two LoRa receivers, microSD logging, live telemetry over USB and Wi-Fi |
+| [TALAVERA v1 test bench](https://github.com/sofia-pacheco/TALAVERA-v1-TestBench) | Successor to WIRIKUTA 1.1: static test bench electronics for solid rocket motors, with hardware-only arming, firing and e-stop |
+| [FlightComputer](https://github.com/Ignitia-Rocket-Lab/FlightComputer) | Flight computer for experimental rockets, based on an STM32 with barometer, IMU, GPS and LoRa |
+| [ESP32_flightComputer](https://github.com/Ignitia-Rocket-Lab/ESP32_flightComputer) | ESP32 flight computer: development and tests |
+| [werika-I-fc-dev](https://github.com/Ignitia-Rocket-Lab/werika-I-fc-dev) | Firmware for the Werika I flight computer |
+| [tatei_werika-I-fc-dev](https://github.com/Ignitia-Rocket-Lab/tatei_werika-I-fc-dev) | Firmware for the Tatei Werika I flight computer |
+| [payload-ignitia-2024](https://github.com/Ignitia-Rocket-Lab/payload-ignitia-2024) | Radiation payload: Geiger counter logged to SD, Arduino Nano |
+| [Banco-de-pruebas](https://github.com/Ignitia-Rocket-Lab/Banco-de-pruebas) | Earlier test bench code |
+| [Ignitia-Rocket-Lab.github.io](https://github.com/Ignitia-Rocket-Lab/Ignitia-Rocket-Lab.github.io) | Team webpage |
+
+---|---|
 | [FlightComputer](https://github.com/Ignitia-Rocket-Lab/FlightComputer) | Flight computer for experimental rockets, based on an STM32 with barometer, IMU, GPS and LoRa |
 | [ESP32_flightComputer](https://github.com/Ignitia-Rocket-Lab/ESP32_flightComputer) | ESP32 flight computer: development and tests |
 | [werika-I-fc-dev](https://github.com/Ignitia-Rocket-Lab/werika-I-fc-dev) | Firmware for the Werika I flight computer |
