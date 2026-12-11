@@ -1,22 +1,71 @@
-# 🚀 **Ignitia Rocket Lab**
-*Pasión con Impacto · Pushing the boundaries of space exploration!*
+<p align="center">
+  <a href="https://ignitia.space">
+    <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/banner.png" alt="Ignitia Rocket Lab. Visit ignitia.space" width="100%">
+  </a>
+</p>
 
-![Reach the stars](https://res.cloudinary.com/dgb1oqgt3/image/upload/v1666847673/gif_bdzix4.gif)
+<p align="center">
+  <a href="https://ignitia.space"><img alt="Website" src="https://img.shields.io/badge/Website-ignitia.space-000000?style=for-the-badge&logo=firefoxbrowser&logoColor=white&labelColor=3a559a"></a>
+  <a href="https://www.linkedin.com/company/ignitia-rocket-lab"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=3a559a"></a>
+  <a href="https://www.instagram.com/ignitia.rocketlab"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white&labelColor=3a559a"></a>
+  <a href="mailto:ignitia.rocketlab@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white&labelColor=3a559a"></a>
+</p>
 
-🌐 [ignitia.space](https://ignitia.space) · 💼 [LinkedIn](https://www.linkedin.com/company/ignitia-rocket-lab) · 📸 [Instagram](https://www.instagram.com/ignitia.rocketlab) · 💌 [ignitia.rocketlab@gmail.com](mailto:ignitia.rocketlab@gmail.com)
+---
 
-## 🌟 About Us
+## Who we are
 
-We are Ignitia Rocket Lab, the experimental rocketry team of Tecnológico de Monterrey, Campus Guadalajara. We design, build, test and fly rockets, and we use every launch to advance aerospace technology through a multidisciplinary approach. Our mission is to give students the chance to apply and expand their knowledge in engineering, science and technology, through hands-on learning and teamwork.
+Ignitia Rocket Lab is the experimental rocketry team of Tecnológico de Monterrey, Campus Guadalajara. We design, build, test and fly our own rockets and the electronics that fly with them. Every launch teaches the next one, and the team gives students hands-on experience in engineering, science and teamwork.
 
-### 🚀 What We Do
+**Pasión con Impacto.**
 
-- **Rocket Design & Development**: from concept to launch, including airframes, recovery systems and our own flight electronics.
-- **Simulations & Testing**: ensuring optimal flight performance through rigorous ground and flight testing.
-- **Competitions & Challenges**: Spaceport America Cup, ENMICE and LASC, the Latin American Space Challenge.
-- **STEM Outreach**: inspiring future generations through workshops and events, such as Engineering Expo TEC and FIL Guadalajara.
+---
 
-## 🏁 Milestones
+## IGNIS flight computer
+
+<table>
+  <tr>
+    <td width="46%" valign="middle">
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/ignis-v2.png" alt="IGNIS v2 flight computer with LEDs on" width="100%">
+    </td>
+    <td valign="middle">
+
+Our open-source flight computer for student rockets.
+
+- Detects apogee in real time
+- Fires the recovery charges
+- Sends telemetry over LoRa and logs every sample to an SD card
+- Flew as the primary flight computer at **LASC 2026** (v2.2)
+- v5 is redesigned for turnkey assembly at JLCPCB, all SMD on a Ø75 mm board
+
+Repository: [IGNIS v2](https://github.com/IgnitiaRocketLab/IGNIS-v2-FlightComputer)
+
+</td>
+  </tr>
+</table>
+
+---
+
+## LASC 2026, Brazil
+
+The Latin American Space Challenge. Our rockets and CanSat competed in September 2026.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/lasc-2026-rocket-patch.png" alt="IGNIS-1 2026-072 mission patch, Rocket Challenge" width="70%"><br>
+      <sub><b>IGNIS-1 · 2026-072</b><br>Rocket Challenge (1 km): <b>9th of 45</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/team-lasc-2026.jpg" alt="Ignitia Rocket Lab team with a rocket at LASC 2026" width="100%"><br>
+      <sub><b>CanSat, Satellite Challenge</b>: <b>9th of 50</b><br>Team at LASC 2026</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Milestones
 
 | When | Milestone |
 |---|---|
@@ -27,17 +76,13 @@ We are Ignitia Rocket Lab, the experimental rocketry team of Tecnológico de Mon
 | 2025 | **ENMICE 2025**: WATI I launch (129 m), 2nd place in project presentation, Honorary Recognition for Team Conduct |
 | 2025 | **Engineering Expo TEC**: 1st place, Physical Prototype |
 | 2026 | **LASC 2026**, Brazil: IGNIS v2.2 flew as the primary flight computer; 9th of 45 in the Rocket Challenge (1 km) and 9th of 50 in the Satellite Challenge |
-| 2026 | **FIL Guadalajara**: presented our electronics and avionics work |
+| 2026 | **FIL Guadalajara**: presented the whole journey to LASC, from the rockets we built to the electronics and avionics behind them |
 
-## 🔧 Our Projects
+---
 
-### 🚀 IGNIS Flight Computer
+## Our projects
 
-An open-source flight computer for student rockets. It detects apogee in real time, fires the recovery charges, streams LoRa telemetry and logs every sample to an SD card. Flown as the primary flight computer at LASC 2026.
-
-Repository: [IGNIS v2](https://github.com/IgnitiaRocketLab/IGNIS-v2-FlightComputer)
-
-### 🚀 WIRIKUTA Test Bench
+### WIRIKUTA Test Bench
 
 WIRIKUTA is a robust system designed to test the thrust generated by each of our motors under real-world conditions. It gives the team accurate data on the actual performance of every motor we develop. It has two modules: the test bench and the control station.
 
@@ -50,7 +95,7 @@ The system supports motors up to O-class and includes several safety protocols:
 
 WIRIKUTA has a 95% ignition success rate and has retrieved data in 100% of tests.
 
-### 💻 Code & Hardware Repositories
+### Code & hardware repositories
 
 | Repository | What it is |
 |---|---|
@@ -62,11 +107,33 @@ WIRIKUTA has a 95% ignition success rate and has retrieved data in 100% of tests
 | [Banco-de-pruebas](https://github.com/Ignitia-Rocket-Lab/Banco-de-pruebas) | Test bench |
 | [Ignitia-Rocket-Lab.github.io](https://github.com/Ignitia-Rocket-Lab/Ignitia-Rocket-Lab.github.io) | Team webpage |
 
-## 🌎 Join Us
+---
 
-We’re always looking for new talent! If you're passionate about rocketry, engineering, or space exploration, join our mission.
+## The team
 
-### 🛠 Ways to Contribute
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/team-fil-2026.jpg" alt="Ignitia Rocket Lab team at the Tecnológico de Monterrey stand at FIL Guadalajara 2026" width="420"><br>
+  <sub>FIL Guadalajara 2026, Tecnológico de Monterrey stand</sub>
+</p>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/team-enmice-2025.jpg" alt="Ignitia Rocket Lab team at ENMICE 2025" width="100%"><br>
+      <sub>ENMICE 2025</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/team-electronics.jpg" alt="Ignitia Rocket Lab team members outdoors" width="100%"><br>
+      <sub>Electronics team</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Join us
+
+We're always looking for new talent! If you're passionate about rocketry, engineering, or space exploration, join our mission.
 
 - Join our development team
 - Help with simulations and design
@@ -74,22 +141,3 @@ We’re always looking for new talent! If you're passionate about rocketry, engi
 - Become a sponsor or partner
 
 💌 **Contact us:** ignitia.rocketlab@gmail.com
-
-## 📸 Gallery
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/team-lasc-2026.jpg" alt="Ignitia Rocket Lab team with a rocket at LASC 2026" width="100%"><br>
-      <sub>LASC 2026, Brazil</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/team-enmice-2025.jpg" alt="Ignitia Rocket Lab team at ENMICE 2025" width="100%"><br>
-      <sub>ENMICE 2025</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/team-electronics.jpg" alt="Ignitia Rocket Lab team members outdoors" width="100%"><br>
-      <sub>Ignitia Rocket Lab team</sub>
-    </td>
-  </tr>
-</table>
