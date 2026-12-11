@@ -22,8 +22,8 @@ We have **36 active members** today.
 **Pasión con Impacto.**
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/team-group-2026.jpg" alt="The whole Ignitia Rocket Lab team on a dry field" width="720"><br>
-  <sub>The whole team</sub>
+  <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/team-fil-2026.jpg" alt="Ignitia Rocket Lab presenting at the Tecnológico de Monterrey stand at FIL Guadalajara 2026" width="380"><br>
+  <sub>Presenting our work at FIL Guadalajara 2026</sub>
 </p>
 
 ---
@@ -170,15 +170,11 @@ WIRIKUTA has a 95% ignition success rate and has retrieved data in 100% of tests
 
 <table>
   <tr>
-    <td align="center" width="33%" valign="top">
+    <td align="center" width="50%" valign="top">
       <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/directive-board.jpg" alt="Current directive board of Ignitia Rocket Lab" width="100%"><br>
       <sub><b>Current directive board</b><br>36 active members</sub>
     </td>
-    <td align="center" width="33%" valign="top">
-      <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/team-fil-2026.jpg" alt="Ignitia Rocket Lab team at the Tecnológico de Monterrey stand at FIL Guadalajara 2026" width="100%"><br>
-      <sub><b>FIL Guadalajara 2026</b><br>Tecnológico de Monterrey stand</sub>
-    </td>
-    <td align="center" width="33%" valign="top">
+    <td align="center" width="50%" valign="top">
       <img src="https://raw.githubusercontent.com/Ignitia-Rocket-Lab/.github/main/profile/assets/team-electronics.jpg" alt="Ignitia Rocket Lab electronics team outdoors" width="100%"><br>
       <sub><b>Electronics team</b></sub>
     </td>
